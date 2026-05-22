@@ -1,0 +1,57 @@
+/* ── styles.css ──────────────────────────────────────
+   Companion stylesheet for Bootstrap assignment.
+   Only light custom overrides — Bootstrap does the
+   heavy lifting.
+─────────────────────────────────────────────────── */
+
+/* Smooth scroll for navbar anchor links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hero image: slight bottom shadow for depth */
+.hero-img {
+  display: block;
+  max-height: 400px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Section headings */
+.section-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px solid #198754; /* Bootstrap success green */
+  display: inline-block;
+}
+
+/* Profile / circular image: subtle lift on hover */
+.profile-pic {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+.profile-pic:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18) !important;
+}
+
+/* Card: add a very subtle left accent border */
+.card {
+  border-left: 4px solid #198754 !important;
+}
+
+/* Table: keep header text crisp */
+.table thead th {
+  letter-spacing: 0.04em;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+
+/* Footer */
+footer {
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+}
